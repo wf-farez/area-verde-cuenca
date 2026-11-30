@@ -3,11 +3,14 @@
 Mapa de áreas verdes por parroquia urbana, m² por habitante frente al estándar (OMS) y calculadora para planificar áreas verdes.
 React 19 + MapLibre GL + deck.gl + Vite, hoja de estilos MOVIDATA, mapa base OpenStreetMap.
 
+**En línea:** https://wf-farez.github.io/area-verde-cuenca/
+
 ## Uso
 ```bash
 npm install
 npm run dev        # desarrollo
 npm run build      # genera dist/ (base "./")
+npm run deploy     # build + publica dist/ en la rama gh-pages (GitHub Pages)
 npm run data       # regenera los datos desde raw/osm.json
 node scripts/build_areas.mjs --descargar   # descarga de nuevo OpenStreetMap y regenera
 ```
