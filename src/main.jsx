@@ -1,0 +1,6 @@
+import { createRoot } from "react-dom/client";
+import "./movidata.css"; // hoja de estilos incluye MapLibre
+import "./styles.css"; // ajustes propios: tabla, ficha y gráficos
+import App from "./App.jsx";
+
+createRoot(document.getElementById("root")).render(<App />);

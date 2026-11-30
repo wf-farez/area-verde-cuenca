@@ -1,0 +1,113 @@
+{
+ "generado": "2026-11-17",
+ "fuenteOSM": "2026-11-17T16:53:19Z",
+ "tasaUrbana": 0.00712757223606685,
+ "anioPoblacion": 2022,
+ "zonas": [
+  {
+   "id": "BELLAVISTA",
+   "nombre": "Bellavista",
+   "m2": 5378723,
+   "poblacion": 31785,
+   "acceso300": 2120434
+  },
+  {
+   "id": "CANARIBAMBA",
+   "nombre": "Cañaribamba",
+   "m2": 1141298,
+   "poblacion": 11552,
+   "acceso300": 968812
+  },
+  {
+   "id": "EL BATAN",
+   "nombre": "El Batán",
+   "m2": 3407191,
+   "poblacion": 26503,
+   "acceso300": 2385275
+  },
+  {
+   "id": "EL SAGRARIO",
+   "nombre": "El Sagrario",
+   "m2": 756567,
+   "poblacion": 4544,
+   "acceso300": 436501
+  },
+  {
+   "id": "EL VECINO",
+   "nombre": "El Vecino",
+   "m2": 3289272,
+   "poblacion": 28214,
+   "acceso300": 1877465
+  },
+  {
+   "id": "GIL RAMIREZ DAVALOS",
+   "nombre": "Gil Ramírez Dávalos",
+   "m2": 623379,
+   "poblacion": 5273,
+   "acceso300": 344619
+  },
+  {
+   "id": "HERMANO MIGUEL",
+   "nombre": "Hermano Miguel",
+   "m2": 6586442,
+   "poblacion": 20751,
+   "acceso300": 4004672
+  },
+  {
+   "id": "HUAYNA CAPAC",
+   "nombre": "Huayna Cápac",
+   "m2": 3735856,
+   "poblacion": 15257,
+   "acceso300": 2735034
+  },
+  {
+   "id": "MACHANGARA",
+   "nombre": "Machángara",
+   "m2": 14748185,
+   "poblacion": 33843,
+   "acceso300": 6257545
+  },
+  {
+   "id": "MONAY",
+   "nombre": "Monay",
+   "m2": 4914581,
+   "poblacion": 24227,
+   "acceso300": 2445454
+  },
+  {
+   "id": "SAN BLAS",
+   "nombre": "San Blas",
+   "m2": 1232212,
+   "poblacion": 8470,
+   "acceso300": 591110
+  },
+  {
+   "id": "SAN SEBASTIAN",
+   "nombre": "San Sebastián",
+   "m2": 9477226,
+   "poblacion": 43959,
+   "acceso300": 6741118
+  },
+  {
+   "id": "SUCRE",
+   "nombre": "Sucre",
+   "m2": 2620117,
+   "poblacion": 15475,
+   "acceso300": 1936866
+  },
+  {
+   "id": "TOTORACOCHA",
+   "nombre": "Totoracocha",
+   "m2": 3405278,
+   "poblacion": 23920,
+   "acceso300": 2000265
+  },
+  {
+   "id": "YANUNCAY",
+   "nombre": "Yanuncay",
+   "m2": 10653643,
+   "poblacion": 67751,
+   "acceso300": 5990451
+  }
+ ]
+}
